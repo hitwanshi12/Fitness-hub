@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Hub - Fitness & Nutrition</title>
+
+  <!-- 
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+  <!-- 
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- 
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body id="top">
+
+  <!-- 
+    - #HEADER
+  -->
+
+  <header class="header" data-header>
+    <div class="container">
+
+      <a href="#" class="logo">
+        Fitness Hub<span class="span">.</span>
+      </a>
+
+      <nav class="navbar" data-navbar>
+
+        <button class="nav-toggle-btn" aria-label="close menu" data-nav-toggler>
+          <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+        </button>
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <a href="#home" class="navbar-link" data-nav-link>Home</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#about" class="navbar-link" data-nav-link>About Us</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#s" class="navbar-link" data-nav-link>All Course</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#course" class="navbar-link" data-nav-link>Blog</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#f" class="navbar-link" data-nav-link>Contact</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+      <a href="#" class="btn btn-primary">Sign Up</a>
+
+      <button class="nav-toggle-btn" aria-label="open manu" data-nav-toggler>
+        <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+      </button>
+
+      <div class="overlay" data-nav-toggler data-overlay></div>
+
+    </div>
+  </header>
+
+
+
+
+
+  <main>
+    <article>
+
+      <!-- 
+        - #HERO
+      -->
+
+      <section class="section hero" aria-label="hero" id="home" data-section
+        style="background-image: url('./assets/images/hero-banner.jpg')">
+        <div class="container">
+
+          <p class="hero-subtitle">Fitness & Nutrition</p>
+
+          <h1 class="h1 hero-title">This life style for your fitness, not only diet.</h1>
+
+          <p class="hero-text">
+            It has survived not only five centuries but also
+          </p>
+
+          <a href="#s" class="btn btn-secondary">Start Course</a>
+
+          <div class="social-wrapper">
+
+            <p class="social-title">Connect with us:</p>
+
+            <ul class="social-list">
+
+              <li>
+                <a href="#" class="social-link">
+                  <ion-icon name="logo-facebook"></ion-icon>
+                </a>
+              </li>
+
+              <li>
+                <a href="#" class="social-link">
+                  <ion-icon name="logo-skype"></ion-icon>
+                </a>
+              </li>
+
+              <li>
+                <a href="#" class="social-link">
+                  <ion-icon name="logo-twitter"></ion-icon>
+                </a>
+              </li>
+
+              <li>
+                <a href="#" class="social-link">
+                  <ion-icon name="logo-linkedin"></ion-icon>
+                </a>
+              </li>
+
+            </ul>
+
+          </div>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #SERVICE
+      -->
+
+      <section class="section service" aria-label="service" data-section id="s">
+        <div class="container" >
+
+          <ul class="grid-list" id="grid-list">
+
+            <li>
+              <div class="service-card">
+
+                <div class="card-icon">
+                  <img src="./assets/images/service-1.svg" width="60" height="60" loading="lazy" alt="Women’s Course">
+                </div>
+
+                <h3 class="h3">
+                  <a href="./dist/women.html" class="card-title">Women’s Course</a>
+                </h3>
+
+                <p class="card-text">
+                  Empower your body and mind with our dynamic women's fitness course designed to enhance strength, flexibility, and overall well-being
+                </p>
+
+                <a href="#" class="btn btn-secondary">
+                  <ion-icon name="arrow-forward"></ion-icon>
+                </a>
+
+              </div>
+            </li>
+
+           
+            <li>
+              <div class="service-card">
+
+                <div class="card-icon">
+                  <img src="./assets/images/service-3.svg" width="60" height="60" loading="lazy" alt="Men’s Course">
+                </div>
+
+                <h3 class="h3">
+                  <a href="./dist/men.html" class="card-title">Men’s Course</a>
+                </h3>
+
+                <p class="card-text">
+                  Unleash your full potential with our intensive men's fitness course, combining high-intensity workouts and tailored training programs to achieve your fitness goals.
+                </p>
+
+                <a href="#" class="btn btn-secondary">
+                  <ion-icon name="arrow-forward"></ion-icon>
+                </a>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #ABOUT
+      -->
+
+      <section class="section about" aria-label="about" id="about" data-section>
+        <div class="container">
+
+          <div class="about-banner img-holder" style="--width: 470; --height: 580;">
+            <img src="./assets/images/about-banner.jpg" width="470" height="580" loading="lazy" alt="about banner"
+              class="img-cover">
+
+            <a href="#" class="btn btn-secondary">Meet Instructor</a>
+          </div>
+
+          <div class="about-content">
+
+            <p class="section-subtitle">25+ Years Of Experience</p>
+
+            <h2 class="h2 section-title">We have expert instructor for help our students.</h2>
+
+            <p class="section-text">
+              Energize your fitness journey with our dedicated and knowledgeable fitness instructor, guiding you towards your goals through engaging workouts and personalized coaching. Join us and unlock your full potential today!
+            </p>
+
+            <h3 class="about-h3">10+ Courses</h3>
+
+            <p class="section-text">
+              Discover a diverse range of fitness courses tailored to suit every individual's needs and goals. Our expert instructors will inspire and challenge you to reach new heights of strength, flexibility, and overall wellness.
+            </p>
+
+          </div>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #COURSE
+      -->
+
+      <section class="section course" aria-label="course" id="course" data-section>
+        <div class="container">
+
+          <div class="title-wrapper">
+            <p class="section-subtitle">3 Blogs Available</p>
+
+            <h2 class="h2 section-title">Fitness & Nutrition Blogs</h2>
+          </div>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="course-card">
+             <a href="./blog1.html">
+                <figure class="card-banner img-holder" style="--width: 350; --height: 300;">
+                  <img src="./assets/images/courses-1.jpg" width="350" height="300" loading="lazy"
+                    alt="Children Nutrition and Cooking" class="img-cover">
+                </figure>
+              </a>
+
+                <div class="card-content">
+
+                
+
+                  <p class="card-author">
+                    <a href="#" class="card-link">
+                      By: <span class="span">Ryan Patterson</span>
+                    </a>
+                  </p>
+
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Children Nutrition and Cooking</a>
+                  </h3>
+
+                 
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="course-card">
+                <a href="./blog2.html">
+                <figure class="card-banner img-holder" style="--width: 350; --height: 300;">
+                  <img src="./assets/images/courses-2.jpg" width="350" height="300" loading="lazy"
+                    alt="Introduction to Food and Health." class="img-cover">
+                </figure>
+              </a>
+                <div class="card-content">
+
+
+
+                  <p class="card-author">
+                    <a href="#" class="card-link">
+                      By: <span class="span">Arlene Daniels</span>
+                    </a>
+                  </p>
+
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Introduction to Food and Health.</a>
+                  </h3>
+
+                  
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="course-card">
+              <a href="./blog3.html">
+                <figure class="card-banner img-holder" style="--width: 350; --height: 300;">
+                  <img src="./assets/images/courses-3.jpg" width="350" height="300" loading="lazy"
+                    alt="Nutrition and Lifestyle in Pregnancy" class="img-cover">
+                </figure>
+              </a>
+                <div class="card-content">
+
+             
+
+                  <p class="card-author">
+                    <a href="#" class="card-link">
+                      By: <span class="span">Selina Benton</span>
+                    </a>
+                  </p>
+
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Nutrition and Lifestyle in Pregnancy</a>
+                  </h3>
+
+                  
+                </div>
+
+              </div>
+            </li>
+
+           
+
+           
+
+            
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #BLOG
+      -->
+
+      <section class="section blog" aria-label="blog" id="blog" data-section>
+        <div class="container">
+
+          <div class="title-wrapper">
+            <p class="section-subtitle">Our Blog Post</p>
+
+            <h2 class="h2 section-title">Latest Article of Nutrition</h2>
+          </div>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="flip-card">
+              <div class="blog-card">
+                <div class="flip-card-front">
+
+                <div class="wrapper">
+
+                  <time class="publish-date" datetime="2022-02-24">
+                    <span class="span">24</span> Feb
+                  </time>
+
+                  <div>
+
+                    <div class="card-author">
+                      <a href="#" class="card-link">
+                        By: <span class="span">Dhruvi Patel</span>
+                      </a>
+                    </div>
+
+                    <ul class="card-meta-list">
+                      <li class="card-meta-item">
+                        <p class="item-text">87 Likes</p>
+                      </li>
+
+                      <li class="card-meta-item">
+                        <p class="item-text">58 Share</p>
+                      </li>
+                    </ul>
+
+                  </div>
+                
+
+                </div>
+                <!--
+                  div wrapper closed
+                -->
+                <h3 class="h3">
+                  <a href="#" class="card-title">"The Role of Hydration in Fitness and Nutrition: Stay Fit, Stay Hydrated"</a>
+                </h3>
+
+                <p class="card-text">
+                 
+                </p>
+
+              </div>
+              <div class="flip-card-back">
+                <h2 style="font-size: 12px;">Water is more than just a thirst quencher; it plays a crucial role in your fitness and nutrition. Discover the significance of hydration for optimal performance and overall health. From regulating body temperature to supporting nutrient absorption and muscle function, staying properly hydrated is key. Learn how dehydration affects your workouts, cognition, and metabolism. Get practical tips on how to maintain adequate hydration levels throughout the day and during exercise. Hydrate effectively, enhance your fitness gains, and unlock your full potential with this essential element.</h2>
+              </div>
+              </div>
+              <!--
+                div blog card closed
+              -->
+              </div>
+            </li>
+
+            <li>
+              <div class="flip-card">
+              <div class="blog-card">
+                <div class="flip-card-front">
+
+                <div class="wrapper">
+
+                  <time class="publish-date" datetime="2022-02-24">
+                    <span class="span">27</span> July
+                  </time>
+
+                  <div>
+
+                    <div class="card-author">
+                      <a href="#" class="card-link">
+                        By: <span class="span">Sangati Chapla</span>
+                      </a>
+                    </div>
+
+                    <ul class="card-meta-list">
+                      <li class="card-meta-item">
+                        <p class="item-text">87 Likes</p>
+                      </li>
+
+                      <li class="card-meta-item">
+                        <p class="item-text">58 Share</p>
+                      </li>
+                    </ul>
+
+                  </div>
+                
+
+                </div>
+                <!--
+                  div wrapper closed
+                -->
+                <h3 class="h3">
+                  <a href="#" class="card-title">"The Power of Protein: Fuel Your Fitness and Nutrition"</a>
+                </h3>
+
+                <p class="card-text">
+                  
+                </p>
+
+              </div>
+              <div class="flip-card-back">
+                <h2 style="font-size: 12px;">Protein is the building block of muscles and a vital component of a well-balanced diet. Uncover the benefits of protein for your fitness and nutrition goals. Learn about the different sources of protein, including lean meats, legumes, and plant-based alternatives, and how they can help you build and repair tissues, support weight management, and boost your metabolism. Discover the optimal protein intake for your fitness level and body composition. Fuel your workouts and nourish your body with this essential nutrient to maximize your fitness potential.</h2>
+              </div>
+              </div>
+              <!--
+                div blog card closed
+              -->
+              </div>
+            </li>
+            <li>
+              <div class="flip-card">
+              <div class="blog-card">
+                <div class="flip-card-front">
+
+                <div class="wrapper">
+
+                  <time class="publish-date" datetime="2022-02-24">
+                    <span class="span">16</span> Oct
+                  </time>
+
+                  <div>
+
+                    <div class="card-author">
+                      <a href="#" class="card-link">
+                        By: <span class="span">Trupal Patel</span>
+                      </a>
+                    </div>
+
+                    <ul class="card-meta-list">
+                      <li class="card-meta-item">
+                        <p class="item-text">87 Likes</p>
+                      </li>
+
+                      <li class="card-meta-item">
+                        <p class="item-text">58 Share</p>
+                      </li>
+                    </ul>
+
+                  </div>
+                
+
+                </div>
+                <!--
+                  div wrapper closed
+                -->
+                <h3 class="h3">
+                  <a href="#" class="card-title">"Smart Snacking for Fitness and Nutrition: Fuel Your Body on the Go"</a>
+                </h3>
+
+                <p class="card-text">
+                  
+                </p>
+
+              </div>
+              <div class="flip-card-back">
+                <h2 style="font-size: 12px;">Snacking can either be a downfall or a tool to support your fitness and nutrition goals. Explore smart snacking strategies to keep you energized and satisfied throughout the day. Discover nutrient-dense options that provide a balance of macronutrients and vitamins. From homemade trail mix to Greek yogurt with fruit, these snacks will keep your cravings at bay and support your fitness journey. Learn about portion control, mindful eating, and healthy alternatives to common snack choices. Master the art of smart snacking and take control of your fitness and nutrition goals.</h2>
+              </div>
+              </div>
+              <!--
+                div blog card closed
+              -->
+              </div>
+            </li>
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #APP
+      -->
+
+     
+    </article>
+  </main>
+
+
+
+
+
+  <!-- 
+    - #FOOTER
+  -->
+
+  <footer class="footer" id="f">
+
+    <div class="footer-top section" data-section>
+      <div class="container">
+
+        <div class="footer-list">
+
+          <p class="footer-list-title">Fitness Hub.</p>
+
+          <p class="footer-list-text">
+            Your ultimate destination for fitness enthusiasts, offering a wealth of resources, expert advice, and cutting-edge workouts to help you achieve optimal health and unlock your fitness potential.
+          </p>
+
+          
+
+        </div>
+
+        <ul class="footer-list">
+
+          <li>
+            <p class="footer-list-title">All Courses</p>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Women exercise</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Men exercise</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Nutrition blogs</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Articles</a>
+          </li>
+
+          
+
+        </ul>
+
+        <ul class="footer-list">
+
+          <li>
+            <p class="footer-list-title">Help Links</p>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Privacy Policy</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Discussion</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Terms & Conditions</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Customer Support</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Course FAQ’s</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Online Classes</a>
+          </li>
+
+        </ul>
+
+        <ul class="footer-list">
+
+          <li>
+            <p class="footer-list-title">Opening Hours</p>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Mon-Fri: 9 AM – 6 PM</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Saturday: 9 AM – 4 PM</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Sunday: Closed</a>
+          </li>
+
+          <li>
+            <p class="footer-list-title address-title">Location</p>
+          </li>
+
+          <li>
+            <address class="address">
+              Charusat University,Anand<br>
+              Gujrat
+            </address>
+          </li>
+
+        </ul>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+
+        <p class="copyright">
+          &copy; 2023 Fitness Hub Made With
+          <ion-icon name="heart" aria-hidden="true"></ion-icon> by
+          <a href="#" class="copyright-link">TechTitans</a>
+        </p>
+
+        <ul class="footer-bottom-list">
+
+          <li class="footer-bottom-item">
+            <a href="#" class="footer-bottom-link">Terms of Service</a>
+          </li>
+
+          <li class="footer-bottom-item">
+            <a href="#" class="footer-bottom-link">Privacy Policy</a>
+          </li>
+
+          <li class="footer-bottom-item">
+            <a href="#" class="footer-bottom-link">Sitemap</a>
+          </li>
+
+          <li class="footer-bottom-item">
+            <a href="#" class="footer-bottom-link">Security</a>
+          </li>
+
+        </ul>
+
+      </div>
+    </div>
+
+  </footer>
+
+
+
+
+
+  <!-- 
+    - #BACK TO TOP
+  -->
+
+  <a href="#top" class="back-top-btn" aria-label="back to top" data-back-top-btn>
+    <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+  </a>
+
+
+
+
+
+  <!-- 
+    - custom js link
+  -->
+  <script src="./assets/js/script.js" defer></script>
+
+  <!-- 
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
